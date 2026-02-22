@@ -1,0 +1,1 @@
+mp_potential_step_object(oPlayer.x, oPlayer.y, movement_speed, oBlob)

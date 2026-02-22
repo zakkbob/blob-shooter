@@ -1,0 +1,49 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Blob Shooter",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Object","folderPath":"folders/Object.yy","name":"Object","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sprite","folderPath":"folders/Sprite.yy","name":"Sprite","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2024.1400.4.991",
+  },
+  "name":"Blob Shooter",
+  "resources":[
+    {"id":{"name":"oBackground","path":"objects/oBackground/oBackground.yy",},},
+    {"id":{"name":"oBlob","path":"objects/oBlob/oBlob.yy",},},
+    {"id":{"name":"oDiamond","path":"objects/oDiamond/oDiamond.yy",},},
+    {"id":{"name":"oEndScreen","path":"objects/oEndScreen/oEndScreen.yy",},},
+    {"id":{"name":"oPlayer","path":"objects/oPlayer/oPlayer.yy",},},
+    {"id":{"name":"oPoints","path":"objects/oPoints/oPoints.yy",},},
+    {"id":{"name":"oSludge","path":"objects/oSludge/oSludge.yy",},},
+    {"id":{"name":"Game","path":"rooms/Game/Game.yy",},},
+    {"id":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
+    {"id":{"name":"sBlob","path":"sprites/sBlob/sBlob.yy",},},
+    {"id":{"name":"sDiamond","path":"sprites/sDiamond/sDiamond.yy",},},
+    {"id":{"name":"sPlayer","path":"sprites/sPlayer/sPlayer.yy",},},
+    {"id":{"name":"sSludge","path":"sprites/sSludge/sSludge.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Game","path":"rooms/Game/Game.yy",},},
+    {"roomId":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
